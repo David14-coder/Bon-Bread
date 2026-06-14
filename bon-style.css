@@ -946,6 +946,9 @@ span{
     .fifth-hero{
         height: auto;
     }
+    .fifth-parent-div{
+        margin: 20px;
+    }
     .sixth-hero{
         /* background: blue; */
         height: auto;
