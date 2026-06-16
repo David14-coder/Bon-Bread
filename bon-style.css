@@ -1,3 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Hubballi&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Heebo:wght@100..900&family=Hubballi&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap');
+
+
+
+
 *{
     margin: 0;
     padding: 0;
@@ -15,7 +21,7 @@ header{
     margin-top: 35%;
     font-size: 17px;
     margin-left: 20px;
-    font-family: Roboto,sans-serif;
+    font-family: "Roboto", sans-serif;
     z-index: 2;
     /* position: absolute; */
 }
@@ -63,7 +69,7 @@ img{
 .child-div{
     display: flex;
     position: absolute;
-    width: 45%;
+    width: 50%;
     flex-direction: column;
     gap: 25px;
     /* background: aqua; */
@@ -72,22 +78,24 @@ img{
 }
 .first-hero-div h1{
     font-size: 80px;
-    font-family: caudex,serif;
+    font-family: "Caudex", serif;
     margin-top: 50px;
     z-index: 2;
     color: rgb(48, 65, 92);
 }
 h3{
     font-size: 60px;
+    font-family: "Caudex", serif;
     z-index: 2;
     color: rgb(33, 33, 33);
 }
 .anchor{
     background: rgb(232, 58, 84);
-    padding: 18px;
+    padding: 15px;
     width: 30%;
     display: flex;
     align-items: center;
+    font-family: "Roboto", sans-serif;
     justify-content: center;
     text-decoration: none;
     border-radius: 5px;
@@ -121,6 +129,7 @@ h3{
     padding-top: 70px;
     margin-left: 20px;
     font-size: 40px;
+    font-family: "Caudex", serif;
 }
 span{
     color: white;
@@ -138,16 +147,21 @@ span{
     margin-top: 60px;
     line-height: 1.6;
     margin-left: 20px;
-    font-size: 17px;
-    font-family: "Roboto Regular", sans-serif;
+    font-size: 16px;
+    font-family: "Heebo", sans-serif;
+}
+.vision-div span{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
 }
 .value-div{
     display: flex;
     margin-top: 55px;
     margin-left: 50px;
-    font-size: 17px;
+    font-size: 16px;
     flex-direction: column;
     gap: 20px;
+    font-family: "Roboto", sans-serif;
     line-height: 1.5;
 }
 .third-hero{
@@ -166,6 +180,7 @@ span{
 }
 .h1-div{
     font-size: 40px;
+    font-family: "Caudex", serif;
     /* background: red; */
     width: 70%;
     position: absolute;
@@ -218,29 +233,35 @@ span{
 
 .fifth-hero{
     background: rgb(232, 67, 21);
-    height: 40vh;
+    height: 60vh;
 }
 .fifth-hero h1{
     margin-left: 20px;
-    padding-top: 50px;
+    padding-top: 80px;
     color: white;
+    font-size: 40px;
+    font-family: "Caudex", serif;
 }
 .fifth-parent-div{
     display: flex;
     align-items: center;
     /* margin-top: 100px; */
-    gap: 90px;
+    gap: 150px;
     margin: 20px;
 }
 .product-div{
-    margin-top: 0;
+    margin-top: 3%;
     color: white;
-    font-size: 20px;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
 }
 .pastries-div{
-    margin-top: 0;
+    margin-top: 30px;
     color: white;
-    font-size: 20px;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
 }
 
 .sixth-hero{
@@ -290,19 +311,28 @@ span{
     /* padding-right: 100px; */
 }
 .contact-us{
-    margin-left: 50px;
+    margin-left: 35px;
     display: flex;
     flex-direction: column;
     gap: 20px;
+    /* background: red; */
+    width: 107%;
 }
 .contact-us h1{
-    font-size: 60px;
+    font-size: 50px;
+    font-family: "Caudex", serif;
+}
+.contact-us p{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    /* background: blue; */
+    width: 40%;
 }
 .a-btn{
     background: rgb(232, 58, 84);
     width: 18%;
     padding: 25px;
-    margin-left: 50px;
+    margin-left: 35px;
     margin-top: 50px;
     padding-bottom: 15px;
     padding-top: 18px;
@@ -316,9 +346,10 @@ span{
     align-items: center;
     justify-content: center;
     text-align: center;
+    font-family: "Roboto", sans-serif;
 }
 .footer{
-    height: 30vh;
+    height: 25vh;
     background: rgb(232, 67, 21);
 }
 .footer-parent-div{
@@ -326,15 +357,18 @@ span{
     justify-content: space-between;
 }
 .numbers-div{
-    margin-top: 120px;
+    margin-top: 50px;
     margin-left: 20px;
     color: white;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 18px;
 }
 .footer-img{
     display: flex;
     gap: 20px;
     margin-right: 90px;
-    margin-top: 120px;
+    margin-top: 60px;
 }
 .face{
     /* margin-left: 50px; */
@@ -883,6 +917,20 @@ span{
     }
 }
 @media(max-width: 320px){
+    .vision-div p{
+        font-size: 14px;
+        text-align: left;
+        background: blue;
+        /* margin-left: 0; */
+    }
+    .vision-div span{
+        font-size: 14px;
+    }
+    .value-div{
+        margin-top: 10px;
+        font-size: 14px;
+        background: blue;
+    }
     .third-hero{
         height: auto;
     }
@@ -949,6 +997,16 @@ span{
     .fifth-parent-div{
         margin: 20px;
     }
+    .product-div{
+        margin: 15px;
+        margin-top: 0;
+        font-size: 14px;
+    }
+    .pastries-div{
+        margin: 15px;
+        margin-top: 0;
+        font-size: 14px;
+    }
     .sixth-hero{
         /* background: blue; */
         height: auto;
@@ -986,13 +1044,17 @@ span{
         flex-direction: column-reverse;
         margin: 0;
         /* background: red; */
+        /* width: 0%; */
     }
     .contact-us h1{
         font-size: 30px;
         order: 2;
     }
     .contact-us p{
-        font-size: 16px;
+        font-size: 18px;
+        /* background: blue; */
+        width: 95%;
+
     }
     .a-btn{
         width: 25%;
