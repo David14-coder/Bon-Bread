@@ -474,6 +474,12 @@ span{
         /* gap: 0; */
         /* background: green; */
     }
+    .contact-us{
+        /* margin-left: 0; */
+    }
+    .sixth-hero{
+        height: auto;
+    }
 }
 @media(min-width: 427px) and (max-width: 769px){
     .third-hero{
@@ -492,6 +498,36 @@ span{
         gap: 0;
         height: 170%;
         /* top: 0; */
+    }
+    .second-hero h1{
+        margin-left: 0;
+    }
+    .vision-div{
+        /* background: blue; */
+        width: 60%;
+        /* order: 1; */
+        /* font-size: 14px; */
+    }
+    .vision-div p{
+        font-size: 14px;
+        order: 1;
+    }
+    .vision-div span{
+        font-size: 14px;
+    }
+    .span{
+        display: none;
+    }
+    .span-q{
+        order: 2;
+    }
+    .mission{
+        order: 3;
+    }
+    .value-div{
+        width: 60%;
+        margin-left: 70px;
+        /* background: blue; */
     }
     .geo-img{
         width: 60%;
@@ -567,7 +603,18 @@ span{
     .bon-img img{
         width: 90%;
         order: 4;
-
+    }
+    .fifth-hero .h111{
+        margin-left: 180px;
+    }
+    .product-div p{
+        font-size: 14px;
+    }
+    .pastries-div{
+        margin-left: 20px;
+    }
+    .pastries-div p{
+        font-size: 14px;
     }
     .sixth-child-div{
         width: 95%;
@@ -581,12 +628,14 @@ span{
     .contact-us{
         display: flex;
         flex-direction: column-reverse;
-        margin-left: 90px;
-    }
-    .contact-us p{
-        font-size: 20px;
+        margin-left: 180px;
         /* background: red; */
         width: 80%;
+    }
+    .contact-us p{
+        font-size: 18px;
+        /* background: red; */
+        width: 70%;
     }
     .contact-us h1{
         font-size: 30px;
@@ -718,7 +767,12 @@ span{
     .bon-img img{
         width: 100%;
         order: 4;
-
+    }
+    .product-div{
+        margin-left: 20px;
+    }
+    .pastries-div p{
+        margin-left: 20px;
     }
     .sixth-child-div{
         width: 95%;
@@ -836,6 +890,19 @@ span{
         margin: 30px;
         margin-top: 0;
     }
+    .product-div{
+        margin-left: 20px;
+    }
+    .product-div p{
+        font-size: 14px;
+    }
+    .pastries-div{
+        margin-left: 20px;
+    }
+    .pastries-div p{
+        font-size: 14px;
+        /* margin-top: 0px; */
+    }
     .sixth-hero{
         /* background: blue; */
         height: auto;
@@ -920,7 +987,8 @@ span{
     .vision-div p{
         font-size: 14px;
         text-align: left;
-        background: blue;
+        width: 100%;
+        /* background: blue; */
         /* margin-left: 0; */
     }
     .vision-div span{
@@ -929,7 +997,19 @@ span{
     .value-div{
         margin-top: 10px;
         font-size: 14px;
-        background: blue;
+        width: 90%;
+        /* background: blue; */
+        /* margin-left: 40px; */
+        /* padding-left: 20px; */
+    }
+    .span{
+        /* margin: 10px; */
+        margin-left: 30px;
+        font-size: 14px;
+    }
+    .span-q{
+        margin-left: 30px;
+        font-size: 14px;
     }
     .third-hero{
         height: auto;
@@ -1000,12 +1080,20 @@ span{
     .product-div{
         margin: 15px;
         margin-top: 0;
+        /* font-size: 14px; */
+    }
+    .product-div p{
+        margin-left: 5px;
+        font-size: 14px;
+    }
+    .pastries-div p{
+        margin-left: 10px;
         font-size: 14px;
     }
     .pastries-div{
         margin: 15px;
         margin-top: 0;
-        font-size: 14px;
+        /* font-size: 12px; */
     }
     .sixth-hero{
         /* background: blue; */
@@ -1043,8 +1131,9 @@ span{
         display: flex;
         flex-direction: column-reverse;
         margin: 0;
+        margin-left: 10px;
         /* background: red; */
-        /* width: 0%; */
+        width: 95%;
     }
     .contact-us h1{
         font-size: 30px;
@@ -1061,6 +1150,7 @@ span{
         order: 3;
         margin: 0;
         margin-top: 20px;
+        margin-left: 10px;
     }
     .footer{
         height: auto;
