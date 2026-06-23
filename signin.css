@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Hubballi&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Heebo:wght@100..900&family=Hubballi&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap');
+
+
+
+
+
+.signin-section{
+    min-height: 100vh;
+    background: rgb(232, 58, 84);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.signin-section h1{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    /* margin-bottom: 30px; */
+}
+.login-div{
+    width: 400px;
+    background: linear-gradient(rgb(207, 83, 101),rgb(229, 150, 162) );
+    padding: 40px;
+    box-shadow: 0 5px 15px rgb(229, 150, 162);
+    
+}
+.login-div label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #241c1c;
+    font-family: "Heebo", sans-serif;
+}
+.login-div input[type="text"] {
+    width: 95%;
+    border: none;
+    padding: 10px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-family: "Heebo", sans-serif;
+}
+.login-div input[type="password"] {
+    width: 95%;
+    border: none;
+    padding: 10px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-family: "Heebo", sans-serif;
+}
+.checkbox-div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-family: "Heebo", sans-serif;
+    font-size: 14px;
+}
+.btn{
+    color: white;
+    padding: 15px;
+    border: none;
+    text-decoration: none;
+    background: rgb(232, 58, 84);
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    display: block;
+    width: 90%;
+    text-align: center;
+    border-radius: 30px;
+    margin-top: 30px;
+    /* margin-bottom: 50px; */
+    font-family: "Heebo", sans-serif;
+
+}
+.links{
+    display: flex;
+    justify-content: space-around;
+    /* align-items: center; */
+    margin-top: 30px;
+    gap: 60px;
+    width: 80%;
+    
+    background: rgb(229, 150, 162);
+    padding: 30px;
+    box-shadow: 0 5px 10px rgb(236, 198, 204);
+    border-radius: 100% 100% 0 0;
+    margin-left: 7px;
+    /* margin-right: 100px; */
+    margin-top: 40px;
+}
+.links a{
+    text-decoration: none;
+    color: #241c1c;
+    font-family: "Heebo", sans-serif;
+    font-size: 14px;
+    /* background: blue; */
+    /* width: 100%; */
+}
+
+
+
+
+
+@media(min-width: 1026px) and (max-width: 1441px){
+    .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 20px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 30%;
+        height: 20%;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 14px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
+
+@media(min-width: 770px) and (max-width: 1025px){
+    .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 18px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 30%;
+        height: 20%;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 11px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
+@media(min-width: 427px) and (max-width: 769px){
+    .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 18px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 40%;
+        height: 20%;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 11px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
+@media(min-width: 375px) and (max-width: 426px){
+    .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 18px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 70%;
+        height: auto;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 10px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
+@media(min-width: 321px) and (max-width: 376px){
+     .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 18px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 60%;
+        height: auto;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 12px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
+@media(max-width: 320px){
+    .signin-section{
+        height: auto;
+        
+    }
+    .signin-section h1{
+        font-size: 18px;
+    }
+    .login-div input[type="text"],
+    .login-div input[type="password"] {
+        width: 100%;
+    }
+    .login-div{
+        width: 60%;
+        height: 40%;
+    }
+    .links{
+        margin: 0;
+        width: 90%;
+        margin-top: 20px;
+        /* border-radius: 0%; */
+        margin-left: 0;
+        display: flex;
+        text-align: left;
+        gap: 30px;
+        
+        margin-right: 20px;
+        padding-right: 1px;
+        /* margin-bottom: 30px; */
+        
+    }
+    .links a{
+        font-size: 12px;
+        /* background: blue; */
+        margin-left: 0;
+        width: 100%;
+        /* margin-right: 0px; */
+        /* margin-left: 0; */
+        
+    }
+}
