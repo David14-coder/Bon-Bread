@@ -67,3 +67,109 @@ input{
 .bottom-section a{
     text-decoration: none;
 }
+
+
+
+
+@media(min-width: 1026px) and (max-width: 1441px){
+    .form-div{
+        width: 35%;
+        height: 380px;
+        margin-left: 280px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+@media(min-width: 770px) and (max-width: 1025px){
+    .form-div{
+        width: 35%;
+        height: 380px;
+        margin-left: 280px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+@media(min-width: 427px) and (max-width: 769px){
+    .form-div{
+        width: 40%;
+        height: 380px;
+        margin-left: 230px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+@media(min-width: 375px) and (max-width: 426px){
+    .form-div{
+        width: 60%;
+        height: 380px;
+        margin-left: 80px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+@media(min-width: 321px) and (max-width: 376px){
+    .form-div{
+        width: 70%;
+        height: 370px;
+        margin-left: 55px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 10px;
+    }
+}
+@media(max-width: 320px){
+    .form-div{
+        width: 80%;
+        height: 370px;
+        margin-left: 30px;
+    }
+    h1{
+        margin-bottom: 30px;
+    }
+    input{
+        margin-top: 0;
+    }
+    .bottom-section{
+        margin-top: 30px;
+        padding: 10px;
+    }
+}

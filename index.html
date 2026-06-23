@@ -81,6 +81,7 @@
 
     <section class="third-hero">
       <div class="third-parent-div">
+        <!-- <div class="quality"> -->
         <div class="h1-div">
           <h1>
             Good Quality <br />
@@ -90,6 +91,7 @@
         <div class="geo-img">
           <img src="./asset/Geo-YBB2004zV9fNQgy8 (1).jpeg" alt="Geo" />
         </div>
+        <!-- </div> -->
 
         <div class="third-child-div">
           <div class="geo-yk">
@@ -179,5 +181,14 @@
         </div>
       </div>
     </footer>
+
+    <script>
+      const menbtn = document.getElementByid("menubtn");
+      const navlist = document.getElementByid("nav-list");
+
+      menubtn.addEvenlistener("click", () => {
+        navlist.classlist.toggle("active");
+      });
+    </script>
   </body>
 </html>
